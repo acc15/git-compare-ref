@@ -1,0 +1,23 @@
+{
+  "name": "git-compare-ref",
+  "displayName": "Git Compare File with Ref",
+  "description": "Diff the active file against its version in any Git branch, tag or commit.",
+  "publisher": "local",
+  "version": "0.1.0",
+  "engines": { "vscode": "^1.90.0" },
+  "extensionDependencies": ["vscode.git"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "gitCompareRef.compare",
+        "title": "Git: Compare Active File with Ref..."
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        { "command": "gitCompareRef.compare", "group": "1_compare@1" }
+      ]
+    }
+  }
+}
