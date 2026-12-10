@@ -2,9 +2,14 @@
   "name": "git-compare-ref",
   "displayName": "Git Compare File with Any Ref",
   "description": "Diff the active file against its version in any Git branch, tag or commit — one command, native diff, no GitLens.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "acc15",
   "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#1e1e1e",
+    "theme": "dark"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/acc15/git-compare-ref.git"
