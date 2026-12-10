@@ -1,12 +1,27 @@
 {
   "name": "git-compare-ref",
-  "displayName": "Git Compare File with Ref",
-  "description": "Diff the active file against its version in any Git branch, tag or commit.",
-  "publisher": "local",
-  "version": "0.1.0",
+  "displayName": "Git Compare File with Any Ref",
+  "description": "Diff the active file against its version in any Git branch, tag or commit — one command, native diff, no GitLens.",
+  "version": "1.0.0",
+  "publisher": "acc15",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/acc15/git-compare-ref.git"
+  },
+  "bugs": {
+    "url": "https://github.com/acc15/git-compare-ref/issues"
+  },
+  "homepage": "https://github.com/acc15/git-compare-ref#readme",
   "engines": { "vscode": "^1.90.0" },
+  "categories": ["SCM Providers", "Other"],
+  "keywords": ["git", "compare", "diff", "branch", "tag", "commit", "ref", "scm"],
   "extensionDependencies": ["vscode.git"],
   "main": "./extension.js",
+  "scripts": {
+    "package": "npx @vscode/vsce package",
+    "publish": "npx @vscode/vsce publish"
+  },
   "contributes": {
     "commands": [
       {
